@@ -1,0 +1,4 @@
+# Lead data contains real people's names and addresses. Never commit it.
+data/
+__pycache__/
+*.pyc
